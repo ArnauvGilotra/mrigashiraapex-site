@@ -71,3 +71,5 @@ footer{padding:24px 0 0}
 @media(max-width:900px){.card{grid-template-columns:1fr}.face{min-height:0}}
 @media(max-width:740px){.grid{grid-template-columns:1fr}.details{padding:24px 24px 10px}.details p{max-width:none}.tools>div{gap:14px 20px}}
 @media(max-width:740px){.face h1{font-size:44px}}
+.details .ic{width:30px;height:30px;fill:none;stroke:#c2521c;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;display:block}
+.details h2{margin-top:12px}
