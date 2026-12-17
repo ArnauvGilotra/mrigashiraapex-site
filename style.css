@@ -45,17 +45,29 @@ footer{gap:15px}
 .tools>div{gap:12px}
 }
 
-/* v2: eight services in two columns */
+/* v3: fewer words, more room */
 body{align-items:start}
-.card{grid-template-columns:.78fr 1.6fr}
-.face h1{font-size:clamp(40px,3.9vw,56px);line-height:.94;letter-spacing:-.06em}
-.details{padding:20px 26px 12px;align-content:start}
-.details h3{font:12px monospace;text-transform:uppercase;letter-spacing:.07em;color:#6b6c64;margin-bottom:4px}
-.grid{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}
-.details article{padding:13px 0;border-top:1px solid #c1c0b6}
-.details article:nth-child(-n+2){border-top:0}
-.details h2{font-size:17px;letter-spacing:-.035em}
-.details p{font-size:13.5px;line-height:1.38}
+main{width:min(1120px,92%);margin:34px auto 48px}
+header{margin-bottom:22px}
+.card{grid-template-columns:.82fr 1.5fr;gap:8px}
+.face{padding:34px 34px 36px;min-height:520px}
+.face h1{font-size:clamp(40px,4.1vw,54px);line-height:.94;white-space:nowrap}
+.face p{font-size:17px;margin:14px 0 20px}
+.details{padding:34px 38px 26px;align-content:start}
+.details h3{font:12px monospace;text-transform:uppercase;letter-spacing:.07em;color:#6b6c64;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;column-gap:44px}
+.details article{padding:22px 0 24px;border-top:1px solid #c1c0b6}
+.details article+article{border-top:1px solid #c1c0b6}
+.details i{font:11px monospace;color:#a04a1f;font-style:normal;letter-spacing:.06em}
+.details h2{font-size:22px;letter-spacing:-.045em;margin-top:6px}
+.details p{font-size:14.5px;line-height:1.4;margin-top:6px;color:#4a4c45;max-width:30ch}
+aside{padding:26px 0}
+.tools{align-items:flex-start;padding:26px 0 28px}
+.tools h2{padding-top:4px;white-space:nowrap}
+.tools>div{gap:18px 30px}
+.tools span{font-size:14.5px}
 .tools img.wide{width:62px;height:16px}
-@media(max-width:900px){.card{grid-template-columns:1fr}}
-@media(max-width:740px){.grid{grid-template-columns:1fr}.details article:nth-child(2){border-top:1px solid #c1c0b6}.details{padding:18px 23px 6px}}
+footer{padding:24px 0 0}
+@media(max-width:900px){.card{grid-template-columns:1fr}.face{min-height:0}}
+@media(max-width:740px){.grid{grid-template-columns:1fr}.details{padding:24px 24px 10px}.details p{max-width:none}.tools>div{gap:14px 20px}}
+@media(max-width:740px){.face h1{font-size:44px}}
